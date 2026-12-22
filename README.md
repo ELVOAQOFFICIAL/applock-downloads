@@ -15,10 +15,13 @@ AppLock covers the apps you choose until you verify with Touch ID, Windows Hello
 - **Locks at once** from the menu bar (Mac), the notification area (Windows), or with a shortcut that works in every app: **Shift+Command+L** on a Mac, **Windows+Shift+L** on Windows.
 - **Hides the whole window.** There is no blurred version to guess from. Clicks and typing do not reach a locked app, and opening it from the Dock or the taskbar brings up the lock.
 - **Keeps the window a window.** You can move, resize, minimize or close a locked window without unlocking it.
-- **Verifies through your system.** Touch ID or your Mac password on a Mac; face, fingerprint or PIN with Windows Hello. An AppLock passcode is an optional second way in.
+- **Verifies through your system.** Touch ID or your Mac password on a Mac; face, fingerprint or PIN with Windows Hello. A passcode is an optional second way in.
+- **Locks itself, too (Mac).** Give AppLock a settings password of its own, so that nobody else can open it, change what is protected or quit it. The password for your apps does not open AppLock, and the other way round.
 - **Follows your system's light or dark appearance,** or the one you choose.
 
 ![AppLock's list of applications on a Mac](images/mac-applications.jpg)
+
+![The page that decides who can open AppLock itself](images/mac-access.jpg)
 
 ![AppLock's list of applications on Windows](images/windows-applications.png)
 
@@ -49,13 +52,13 @@ AppLock is not signed with paid developer certificates yet, so your system may w
 
 - macOS and Windows do the verification. AppLock only learns whether it succeeded and never receives your fingerprint, face, PIN or password.
 - There is no account, and AppLock makes no network connections.
-- If you set an AppLock passcode, only a salted hash of it is stored, on your computer.
+- If you set a passcode or a settings password, only a salted hash of it is stored, on your computer.
 
 ## What it cannot do
 
 AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session.
 
-- It does not encrypt files, and someone with administrator access can get around it. Keep using a login password and disk encryption for that.
+- It does not encrypt files. Someone with technical knowledge and access to your account can end AppLock or remove its files, which also removes the settings password. Keep using a login password and disk encryption.
 - On a Mac, an app that is opened by another program without any warning can be visible for a single frame before its cover is in place.
 - On a Mac, an app in full screen stays covered, but Mission Control can show a small picture of it.
 - On Windows, AppLock cannot fully control programs that run as administrator.

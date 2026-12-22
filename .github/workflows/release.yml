@@ -1,0 +1,33 @@
+name: Publish release
+
+# script/publish-release.sh in the AppLock source repository pushes the tested
+# packages to the branch "incoming". This turns them into a release.
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat VERSION)
+          [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Not a version: $version"; exit 1; }
+          {
+            echo "- **Mac** (macOS 14 or newer, Apple silicon): \`AppLock.dmg\`"
+            echo "- **Windows** (Windows 11, 64-bit): \`AppLock.exe\`"
+            echo
+            echo "SHA-256 checksums:"
+            echo '```'
+            sha256sum AppLock.dmg AppLock.exe
+            echo '```'
+          } > notes.md
+          gh release create "$version" AppLock.dmg AppLock.exe --target main --title "AppLock ${version#v}" --notes-file notes.md
+          git push origin --delete incoming

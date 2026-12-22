@@ -1,21 +1,65 @@
+<img src="images/icon.png" width="72" alt="">
+
 # AppLock
 
-AppLock asks for verification before selected applications can be used on your computer.
+AppLock covers the apps you choose until you verify with Touch ID, Windows Hello or a passcode. Everything else on your computer stays open.
 
-## Download
+**[Website](https://applock.elvoaq.com)** · **[Download for Mac](https://github.com/ELVOAQOFFICIAL/applock-downloads/releases/latest/download/AppLock.dmg)** · **[Download for Windows](https://github.com/ELVOAQOFFICIAL/applock-downloads/releases/latest/download/AppLock.exe)** · [All versions](https://github.com/ELVOAQOFFICIAL/applock-downloads/releases)
 
-Open the [latest release](https://github.com/ELVOAQOFFICIAL/applock-downloads/releases/latest) and choose the file for your computer:
+![Calendar on a Mac, locked by AppLock](images/mac-locked.jpg)
 
-- **Mac** (macOS 14 or newer, Apple silicon): `AppLock.dmg`. Open it and drag AppLock to Applications.
-- **Windows** (Windows 11, 64-bit): `AppLock.exe`. Save it where you want to keep it and open it.
+## What it does
+
+- **Protects the apps you pick.** Add an app from a list and switch its protection on or off.
+- **Locks each app on its own terms:** every time you leave it, after one minute to one hour without use, or only when you lock it yourself.
+- **Locks at once** from the menu bar (Mac), the notification area (Windows), or with a shortcut that works in every app: **Shift+Command+L** on a Mac, **Windows+Shift+L** on Windows.
+- **Hides the whole window.** There is no blurred version to guess from. Clicks and typing do not reach a locked app, and opening it from the Dock or the taskbar brings up the lock.
+- **Keeps the window a window.** You can move, resize, minimize or close a locked window without unlocking it.
+- **Verifies through your system.** Touch ID or your Mac password on a Mac; face, fingerprint or PIN with Windows Hello. An AppLock passcode is an optional second way in.
+- **Follows your system's light or dark appearance,** or the one you choose.
+
+![AppLock's list of applications on a Mac](images/mac-applications.jpg)
+
+![AppLock's list of applications on Windows](images/windows-applications.png)
+
+## Requirements
+
+| | |
+|---|---|
+| **Mac** | macOS 14 or newer, Apple silicon (M1 or later) |
+| **Windows** | Windows 11, 64-bit |
 
 ## First start
 
-AppLock is not yet signed with a paid developer certificate, so your system may warn you.
+AppLock is not signed with paid developer certificates yet, so your system may warn you. Only continue with files from this page or from [applock.elvoaq.com](https://applock.elvoaq.com). Each release lists the checksums of its files.
 
-- **Mac:** try to open AppLock once, then choose **Open Anyway** in System Settings, Privacy & Security.
-- **Windows:** choose **More info**, then **Run anyway**.
+**Mac**
 
-Only do this for files downloaded from this page.
+1. Open `AppLock.dmg` and drag AppLock to Applications.
+2. Try to open AppLock once, then go to System Settings, Privacy & Security, and choose **Open Anyway**.
+3. Allow AppLock under Accessibility. It uses this to move, resize and close locked windows, and to have the cover ready before you switch to a locked app. Locking works without it.
 
-AppLock is a convenience for a shared or unattended desktop. It does not replace your computer's own login or disk encryption.
+**Windows**
+
+1. Save `AppLock.exe` where you want to keep it. There is no installer.
+2. Open it. If Windows warns you, choose **More info**, then **Run anyway**.
+3. Set up Windows Hello or an AppLock passcode under Security. Without one of them there would be no way to unlock, so AppLock does not lock anything yet.
+
+## Privacy
+
+- macOS and Windows do the verification. AppLock only learns whether it succeeded and never receives your fingerprint, face, PIN or password.
+- There is no account, and AppLock makes no network connections.
+- If you set an AppLock passcode, only a salted hash of it is stored, on your computer.
+
+## What it cannot do
+
+AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session.
+
+- It does not encrypt files, and someone with administrator access can get around it. Keep using a login password and disk encryption for that.
+- On a Mac, an app that is opened by another program without any warning can be visible for a single frame before its cover is in place.
+- On a Mac, an app in full screen stays covered, but Mission Control can show a small picture of it.
+- On Windows, AppLock cannot fully control programs that run as administrator.
+
+## Help
+
+Write to [support@elvoaq.com](mailto:support@elvoaq.com). AppLock is made by [ELVOAQ](https://elvoaq.com).

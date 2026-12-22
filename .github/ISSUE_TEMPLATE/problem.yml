@@ -1,0 +1,30 @@
+name: Problem
+description: Something does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Do not include passwords or personal information.
+  - type: textarea
+    id: message
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: Name the locked app and what you did just before.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Mac or Windows, and its version if you know it
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AppLock version
+      description: On a Mac, choose AppLock, then About AppLock.

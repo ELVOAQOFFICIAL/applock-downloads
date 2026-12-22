@@ -59,10 +59,17 @@ AppLock is not signed with paid developer certificates yet, so your system may w
 AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session.
 
 - It does not encrypt files. Someone with technical knowledge and access to your account can end AppLock or remove its files, which also removes the settings password. Keep using a login password and disk encryption.
-- On a Mac, an app that is opened by another program without any warning can be visible for a single frame before its cover is in place.
+- On a Mac, a locked app that another program opens directly, for example through a link, can be visible for one or two frames (about 0.03 seconds) before its cover is in place.
 - On a Mac, an app in full screen stays covered, but Mission Control can show a small picture of it.
 - On Windows, AppLock cannot fully control programs that run as administrator.
 
-## Help
+## Feedback and help
 
-Write to [support@elvoaq.com](mailto:support@elvoaq.com). AppLock is made by [ELVOAQ](https://elvoaq.com).
+Problems, suggestions and any other feedback are welcome.
+
+- **[Report a problem](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=problem.yml)**
+- **[Suggest an improvement](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=suggestion.yml)**
+- **[Give general feedback](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=experience.yml)**
+- [Read existing feedback](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues?q=is%3Aissue)
+
+These are public and need a GitHub account. Without one, for private matters, and for security problems, write to [support@elvoaq.com](mailto:support@elvoaq.com) or use the [form on the website](https://applock.elvoaq.com/#feedback). AppLock is made by [ELVOAQ](https://elvoaq.com).

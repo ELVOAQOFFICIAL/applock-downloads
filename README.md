@@ -25,6 +25,10 @@ AppLock covers the apps you choose until you verify with Touch ID, Windows Hello
 
 ![AppLock's list of applications on Windows](images/windows-applications.png)
 
+## Price
+
+On a Mac, AppLock is free for up to five applications, with every feature. A license removes the limit. It is one payment, not a subscription. The [website](https://applock.elvoaq.com/#license) says what it costs and whether it is on sale already; until it is, there is no limit. AppLock for Windows is free without a limit.
+
 ## Requirements
 
 | | |
@@ -51,7 +55,7 @@ AppLock is not signed with paid developer certificates yet, so your system may w
 ## Privacy
 
 - macOS and Windows do the verification. AppLock only learns whether it succeeded and never receives your fingerprint, face, PIN or password.
-- There is no account, and AppLock makes no network connections.
+- There is no account, and AppLock sends no usage data. On a Mac it goes online only for the license: to read the price near the free limit, and once to check a key you enter.
 - If you set a passcode or a settings password, only a salted hash of it is stored, on your computer.
 
 ## What it cannot do
@@ -59,7 +63,6 @@ AppLock is not signed with paid developer certificates yet, so your system may w
 AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session.
 
 - It does not encrypt files. Someone with technical knowledge and access to your account can end AppLock or remove its files, which also removes the settings password. Keep using a login password and disk encryption.
-- On a Mac, a locked app that another program opens directly, for example through a link, can be visible for one or two frames (about 0.03 seconds) before its cover is in place.
 - On a Mac, an app in full screen stays covered, but Mission Control can show a small picture of it.
 - On Windows, AppLock cannot fully control programs that run as administrator.
 
@@ -67,9 +70,9 @@ AppLock is for a computer that other people sit at, or that you walk away from. 
 
 Problems, suggestions and any other feedback are welcome.
 
-- **[Report a problem](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=problem.yml)**
-- **[Suggest an improvement](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=suggestion.yml)**
-- **[Give general feedback](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=experience.yml)**
-- [Read existing feedback](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues?q=is%3Aissue)
+- **[Problem](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=problem.yml)**
+- **[Request](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=suggestion.yml)**
+- **[Comment](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=experience.yml)**
+- [View all entries](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues?q=is%3Aissue)
 
 These are public and need a GitHub account. Without one, for private matters, and for security problems, write to [support@elvoaq.com](mailto:support@elvoaq.com) or use the [form on the website](https://applock.elvoaq.com/#feedback). AppLock is made by [ELVOAQ](https://elvoaq.com).

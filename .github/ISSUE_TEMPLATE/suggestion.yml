@@ -1,25 +1,22 @@
-name: Suggestion
-description: Something AppLock should do or do better
+name: Request
+description: Something AppLock should do, or do differently.
 labels: ["enhancement"]
 body:
-  - type: markdown
-    attributes:
-      value: Everything you write here is public. Do not include passwords or personal information.
   - type: textarea
     id: message
     attributes:
-      label: What would you like AppLock to do?
+      label: Description
+      description: This entry is public. Leave out passwords and personal information.
     validations:
       required: true
   - type: input
     id: system
     attributes:
       label: System
-      description: Mac or Windows, and its version if you know it
+      placeholder: Mac or Windows, with its version
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: AppLock version
-      description: On a Mac, choose AppLock, then About AppLock.

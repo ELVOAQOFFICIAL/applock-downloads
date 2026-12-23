@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security problem
+  - name: Security or private matter
     url: https://applock.elvoaq.com/#feedback
-    about: Please do not describe a way around the lock in public. Send it by email instead.
-  - name: Private question
-    url: https://applock.elvoaq.com/#feedback
-    about: Write to support@elvoaq.com if you do not want to post in public.
+    about: Please write to support@elvoaq.com instead of posting in public.

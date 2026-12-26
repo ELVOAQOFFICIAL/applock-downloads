@@ -16,7 +16,7 @@ AppLock covers the apps you choose until you verify with Touch ID, Windows Hello
 - **Hides the whole window.** There is no blurred version to guess from. Clicks and typing do not reach a locked app, and opening it from the Dock or the taskbar brings up the lock.
 - **Keeps the window a window.** You can move, resize, minimize or close a locked window without unlocking it.
 - **Verifies through your system.** Touch ID or your Mac password on a Mac; face, fingerprint or PIN with Windows Hello. A passcode is an optional second way in.
-- **Locks itself, too (Mac).** Give AppLock a settings password of its own, so that nobody else can open it, change what is protected or quit it. The password for your apps does not open AppLock, and the other way round.
+- **Locks itself, too (Mac).** Give AppLock a settings password of its own, so that nobody else can open it, or change what is protected. The password for your apps does not open AppLock, and the other way round.
 - **Follows your system's light or dark appearance,** or the one you choose.
 
 ![AppLock's list of applications on a Mac](images/mac-applications.jpg)
@@ -43,27 +43,34 @@ AppLock is not signed with paid developer certificates yet, so your system may w
 **Mac**
 
 1. Open `AppLock.dmg` and drag AppLock to Applications.
-2. Try to open AppLock once, then go to System Settings, Privacy & Security, and choose **Open Anyway**.
+2. Check the SHA-256 checksum in the release notes before opening AppLock. This build has no Apple Developer ID or notarization. See [Apple’s guidance](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if macOS reports malware or damage.
 3. Allow AppLock under Accessibility. It uses this to move, resize and close locked windows, and to have the cover ready before you switch to a locked app. Locking works without it.
+4. Choose **Open at Login** in AppLock, so that it also protects after a restart.
 
 **Windows**
 
 1. Save `AppLock.exe` where you want to keep it. There is no installer.
-2. Open it. If Windows warns you, choose **More info**, then **Run anyway**.
+2. Compare the download’s SHA-256 checksum with the release notes. The file is unsigned, so Windows may warn about the publisher or block it. Keep your security settings enabled.
 3. Set up Windows Hello or an AppLock passcode under Security. Without one of them there would be no way to unlock, so AppLock does not lock anything yet.
+4. Choose **Start with Windows** in AppLock, so that it also protects after a restart.
 
 ## Privacy
 
 - macOS and Windows do the verification. AppLock only learns whether it succeeded and never receives your fingerprint, face, PIN or password.
-- There is no account, and AppLock sends no usage data. On a Mac it goes online only for the license: to read the price near the free limit, and once to check a key you enter.
+- There is no account, and AppLock sends no usage data. On a Mac it goes online only for the license: to read the price near the free limit and on the License page, and once to check a key you enter.
+- While an app is locked, AppLock notices clicks and a few keys, such as Return, to have the cover ready in time. It does not record or send what you type.
 - If you set a passcode or a settings password, only a salted hash of it is stored, on your computer.
 
 ## What it cannot do
 
-AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session.
+AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session. It keeps honest people out; it does not stop a determined person at your unlocked computer.
 
-- It does not encrypt files. Someone with technical knowledge and access to your account can end AppLock or remove its files, which also removes the settings password. Keep using a login password and disk encryption.
-- On a Mac, an app in full screen stays covered, but Mission Control can show a small picture of it.
+- Anyone at your unlocked computer can end AppLock with Force Quit or the Task Manager, restart the computer, or remove AppLock's files, which also removes the settings password. Lock the screen when you leave, and use a login password.
+- It does not encrypt files. Use disk encryption for that.
+- Notifications of a locked app can still appear. Turn off their previews in the system settings.
+- Locked and hidden apps on a Mac run with low priority, so an export or download in them can take longer.
+- If AppLock was ended by force, a locked window can stay hidden. Open AppLock again to get it back.
+- On a Mac, Mission Control can show a full-screen preview. A window may briefly appear when another program opens it.
 - On Windows, AppLock cannot fully control programs that run as administrator.
 
 ## Feedback and help

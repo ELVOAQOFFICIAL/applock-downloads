@@ -38,12 +38,12 @@ On a Mac, AppLock is free for up to five applications, with every feature. A lic
 
 ## First start
 
-AppLock is not signed with paid developer certificates yet, so your system may warn you. Only continue with files from this page or from [applock.elvoaq.com](https://applock.elvoaq.com). Each release lists the checksums of its files.
+AppLock for Mac is signed with an Apple Developer ID and notarized by Apple. AppLock for Windows is not signed with a paid certificate yet, so Windows may warn you. Only continue with files from this page or from [applock.elvoaq.com](https://applock.elvoaq.com). Each release lists the checksums of its files.
 
 **Mac**
 
 1. Open `AppLock.dmg` and drag AppLock to Applications.
-2. Check the SHA-256 checksum in the release notes before opening AppLock. This build has no Apple Developer ID or notarization. See [Apple’s guidance](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if macOS reports malware or damage.
+2. Open AppLock from Applications and confirm that you want to open an app from the internet. If macOS says that it cannot verify AppLock, you have an older copy: delete it and download the current one.
 3. Allow AppLock under Accessibility. It uses this to move, resize and close locked windows, and to have the cover ready before you switch to a locked app. Locking works without it.
 4. Choose **Open at Login** in AppLock, so that it also protects after a restart.
 

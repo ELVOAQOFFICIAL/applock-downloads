@@ -1,4 +1,4 @@
-name: Request
+name: Suggestion
 description: Something AppLock should do, or do differently.
 labels: ["enhancement"]
 body:

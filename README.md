@@ -78,8 +78,7 @@ AppLock is for a computer that other people sit at, or that you walk away from. 
 Problems, suggestions and any other feedback are welcome.
 
 - **[Problem](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=problem.yml)**
-- **[Request](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=suggestion.yml)**
-- **[Comment](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=experience.yml)**
+- **[Suggestion](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues/new?template=suggestion.yml)**
 - [View all entries](https://github.com/ELVOAQOFFICIAL/applock-downloads/issues?q=is%3Aissue)
 
 These are public and need a GitHub account. Without one, for private matters, and for security problems, write to [support@elvoaq.com](mailto:support@elvoaq.com) or use the [form on the website](https://applock.elvoaq.com/#feedback). AppLock is made by [ELVOAQ](https://elvoaq.com).

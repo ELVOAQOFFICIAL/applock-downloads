@@ -51,7 +51,7 @@ AppLock for Mac is signed with an Apple Developer ID and notarized by Apple. App
 
 1. Save `AppLock.exe` where you want to keep it. There is no installer.
 2. Compare the download’s SHA-256 checksum with the release notes. The file is unsigned, so Windows may warn about the publisher or block it. Keep your security settings enabled.
-3. Set up Windows Hello or an AppLock passcode under Security. Without one of them there would be no way to unlock, so AppLock does not lock anything yet.
+3. Set up Windows Hello or an AppLock passcode under Unlocking apps. Without one of them there would be no way to unlock, so AppLock does not lock anything yet.
 4. Choose **Start with Windows** in AppLock, so that it also protects after a restart.
 
 ## Privacy
@@ -65,12 +65,12 @@ AppLock for Mac is signed with an Apple Developer ID and notarized by Apple. App
 
 AppLock is for a computer that other people sit at, or that you walk away from. It works while it is running, in your own session. It keeps honest people out; it does not stop a determined person at your unlocked computer.
 
-- Anyone at your unlocked computer can end AppLock with Force Quit or the Task Manager, restart the computer, or remove AppLock's files, which also removes the settings password. Lock the screen when you leave, and use a login password.
+- Unless you switch on **Keep AppLock running**, anyone at your unlocked computer can end AppLock with Force Quit or the Task Manager. With it, AppLock opens again at once with your apps still locked, and the computer shows its lock screen after the third time in a minute.
+- An administrator of the computer can always remove AppLock. Lock the screen when you leave, and use a login password.
 - It does not encrypt files. Use disk encryption for that.
 - Notifications of a locked app can still appear. Turn off their previews in the system settings.
 - Locked and hidden apps on a Mac run with low priority, so an export or download in them can take longer.
-- If AppLock was ended by force, a locked window can stay hidden. Open AppLock again to get it back.
-- On a Mac, Mission Control can show a full-screen preview. A window may briefly appear when another program opens it.
+- If AppLock was ended by force and is not kept running, a locked window can stay hidden. Open AppLock again to get it back.
 - On Windows, AppLock cannot fully control programs that run as administrator.
 
 ## Feedback and help
